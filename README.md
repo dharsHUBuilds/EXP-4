@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name: Dharshan.V** | | **Reg. No.: 26018159** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date: 30.11.2026** | | **Batch / Section: 26ODJ084** | |
 
 ---
 
@@ -49,59 +49,33 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 4. Repeat the above steps for the full wave bridge rectifier.
 5. Simulate both rectifiers, with and without filter, in Proteus and capture the input and output waveforms on the virtual oscilloscope.
 
-## CIRCUIT DIAGRAMS
+## CIRCUIT DIAGRAMS USING PROTEUS
 
 ### Half wave rectifier without filter
-
-*[ Insert the half wave rectifier without filter circuit diagram here ]*
-
-**Figure 1:** Half wave rectifier without filter
+<img width="638" height="346" alt="EXP 4 HW WITHOUT FILTER  CIRCUIT" src="https://github.com/user-attachments/assets/fe117223-4ca4-45f4-bbb3-07a4c37b4e53" />
 
 ### Half wave rectifier with filter
-
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
-
-**Figure 2:** Half wave rectifier with filter
+<img width="674" height="615" alt="EXP 4 HW WITH FILTER CIRCUIT" src="https://github.com/user-attachments/assets/50473b71-5470-4617-aea2-a90f47c7e1e1" />
 
 ### Full wave bridge rectifier without filter
-
-*[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
-
-**Figure 3:** Full wave bridge rectifier without filter
+<img width="1169" height="583" alt="EXP 4 FW WITHOUT FILTER CIRCUIT" src="https://github.com/user-attachments/assets/9a103b71-4b80-4d59-9e92-68d21589d83d" />
 
 ### Full wave bridge rectifier with filter
+<img width="978" height="814" alt="EXP 4 FW WITH FILTER CIRCUIT" src="https://github.com/user-attachments/assets/4cf5b623-1701-4898-9aaf-faa5b75fe7c0" />
 
-*[ Insert the full wave bridge rectifier with filter circuit diagram here ]*
-
-**Figure 4:** Full wave bridge rectifier with filter
-
-## SIMULATION AND WAVEFORMS USING PROTEUS
-
-Build each rectifier in Proteus, with and without the capacitor filter. Use the virtual oscilloscope to display the input (secondary) and output waveforms together, and paste the screenshots below.
+## SIMULATED WAVEFORMS USING PROTEUS
 
 ### Half wave rectifier without filter – waveform
-
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
-
-**Figure 5:** Proteus waveform – half wave rectifier without filter
+<img width="644" height="300" alt="EXP 4 HW WITHOUT FILTER GRAPH" src="https://github.com/user-attachments/assets/e202bb48-a990-4019-9e19-468bca55c5d4" />
 
 ### Half wave rectifier with filter – waveform
-
-*[ Paste the Proteus half wave rectifier with filter waveform screenshot here ]*
-
-**Figure 6:** Proteus waveform – half wave rectifier with filter
+<img width="641" height="292" alt="EXP 4  HW WITH FILTER GRAPH" src="https://github.com/user-attachments/assets/0c1bce7d-1db3-4d3d-9cea-422cce57653b" />
 
 ### Full wave bridge rectifier without filter – waveform
-
-*[ Paste the Proteus full wave bridge rectifier without filter waveform screenshot here ]*
-
-**Figure 7:** Proteus waveform – full wave bridge rectifier without filter
+<img width="643" height="308" alt="EXP 4 FW WITHOUT FILTER GRAPH" src="https://github.com/user-attachments/assets/0b647b4f-83c8-4536-8b5d-0954f21c3e1f" />
 
 ### Full wave bridge rectifier with filter – waveform
-
-*[ Paste the Proteus full wave bridge rectifier with filter waveform screenshot here ]*
-
-**Figure 8:** Proteus waveform – full wave bridge rectifier with filter
+<img width="1093" height="589" alt="EXP 4 FW WITH FILTER GRAPH" src="https://github.com/user-attachments/assets/cccb0e79-95a5-478a-975d-db89763c95bd" />
 
 ## FORMULAE
 
@@ -143,3 +117,88 @@ Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load
 ## RESULT
 
 Thus, the input and output waveforms of the half wave and full wave bridge rectifiers with and without filter were observed using Proteus.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
