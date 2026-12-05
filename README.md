@@ -52,15 +52,24 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 ## CIRCUIT DIAGRAMS USING PROTEUS
 
 ### Half wave rectifier without filter
+<img width="1080" height="606" alt="hw without filter" src="https://github.com/user-attachments/assets/5d5ad8f7-957a-4f4a-8fe4-9b8cc0b9d4b3" />
+
 <img width="638" height="346" alt="EXP 4 HW WITHOUT FILTER  CIRCUIT" src="https://github.com/user-attachments/assets/fe117223-4ca4-45f4-bbb3-07a4c37b4e53" />
 
 ### Half wave rectifier with filter
+<img width="1249" height="575" alt="hw with filter" src="https://github.com/user-attachments/assets/3064e2af-1e64-4a77-9b7b-df270e984ab8" />
+
 <img width="674" height="615" alt="EXP 4 HW WITH FILTER CIRCUIT" src="https://github.com/user-attachments/assets/50473b71-5470-4617-aea2-a90f47c7e1e1" />
 
 ### Full wave bridge rectifier without filter
+<img width="1280" height="920" alt="fw without filter" src="https://github.com/user-attachments/assets/f7444382-7e42-4fa6-acd2-fabca8a5fa83" />
+
+
 <img width="1169" height="583" alt="EXP 4 FW WITHOUT FILTER CIRCUIT" src="https://github.com/user-attachments/assets/9a103b71-4b80-4d59-9e92-68d21589d83d" />
 
 ### Full wave bridge rectifier with filter
+<img width="1280" height="597" alt="fw with filter4" src="https://github.com/user-attachments/assets/8a874e34-b9a3-4f7d-8988-683b7e67618a" />
+
 <img width="978" height="814" alt="EXP 4 FW WITH FILTER CIRCUIT" src="https://github.com/user-attachments/assets/4cf5b623-1701-4898-9aaf-faa5b75fe7c0" />
 
 ## SIMULATED WAVEFORMS USING PROTEUS
@@ -71,11 +80,18 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 ### Half wave rectifier with filter – waveform
 <img width="641" height="292" alt="EXP 4  HW WITH FILTER GRAPH" src="https://github.com/user-attachments/assets/0c1bce7d-1db3-4d3d-9cea-422cce57653b" />
 
+### Model Graph
+<img width="1280" height="765" alt="half wave graph" src="https://github.com/user-attachments/assets/61dc041b-b58b-45b1-bbcc-641869e89d0d" />
+
 ### Full wave bridge rectifier without filter – waveform
 <img width="643" height="308" alt="EXP 4 FW WITHOUT FILTER GRAPH" src="https://github.com/user-attachments/assets/0b647b4f-83c8-4536-8b5d-0954f21c3e1f" />
 
 ### Full wave bridge rectifier with filter – waveform
 <img width="1093" height="589" alt="EXP 4 FW WITH FILTER GRAPH" src="https://github.com/user-attachments/assets/cccb0e79-95a5-478a-975d-db89763c95bd" />
+
+### Model Graph
+<img width="1280" height="833" alt="full wave graph" src="https://github.com/user-attachments/assets/5c6ad7f0-0c81-4ece-ab02-9851a4de4a4c" />
+
 
 ## FORMULAE
 
